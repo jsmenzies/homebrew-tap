@@ -6,25 +6,25 @@ cask "fresh" do
     end
   end
 
-  version "2.3.2"
+  version "2.3.3"
 
   on_macos do
     on_arm do
-      sha256 "d73292062bd4099b694e619d3818f8f662c30f97402c1d565156406a50da1ba5"
+      sha256 "6d9c63357ced6ec74569e69d95bdfc1f36ad626c9f777fb270e6baa690797901"
       url "https://github.com/jsmenzies/fresh/releases/download/v#{version}/fresh_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5b9e3dc9a910200e0c0fcd359968bc9684e905330a3b8a84ed58fcf74144b2dc"
+      sha256 "e9805a288c419b49fd442258d88c4266ce4ea6762169aa62d404218784ef6fe2"
       url "https://github.com/jsmenzies/fresh/releases/download/v#{version}/fresh_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "02f21fe25a7bf5db17f304f3fbe72d4dcb8fce47e169b64fc50f5797f8ec0628"
+      sha256 "69169c105106f2d9bd474d232522aa88d8a699520f74edf07fa22abe35d8326d"
       url "https://github.com/jsmenzies/fresh/releases/download/v#{version}/fresh_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "87afdc3ee4ee6257da9030cee5ab17077fd13e401ce2e613b0898adfdf81c1e7"
+      sha256 "1dd5b30fa59ef227f10f03e004f4c611d78d7d1aafaca2c8c601c4aab99a93ca"
       url "https://github.com/jsmenzies/fresh/releases/download/v#{version}/fresh_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -39,5 +39,5 @@ cask "fresh" do
 
   binary "fresh"
 
-  # No zap stanza required
+  zap :not_required
 end
