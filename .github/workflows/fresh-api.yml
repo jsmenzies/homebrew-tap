@@ -1,0 +1,53 @@
+name: Publish Fresh cask metadata
+
+on:
+  push:
+    branches: [main]
+    paths: [Casks/fresh.rb, .github/workflows/fresh-api.yml, .github/fresh-api.jq]
+  pull_request:
+    paths: [Casks/fresh.rb, .github/workflows/fresh-api.yml, .github/fresh-api.jq]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  generate:
+    runs-on: macos-15
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: 1
+      HOMEBREW_NO_ANALYTICS: 1
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Render all platform variants with Homebrew
+        run: |
+          brew tap jsmenzies/tap "file://$GITHUB_WORKSPACE"
+          brew trust --cask jsmenzies/tap/fresh
+          brew info --json=v2 --cask --variations jsmenzies/tap/fresh |
+            jq -eS -f .github/fresh-api.jq > fresh.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fresh-api
+          path: fresh.json
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: generate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v4
+        with:
+          name: fresh-api
+          path: api/cask
+      - name: Publish changed metadata
+        run: |
+          git add api/cask/fresh.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh Fresh cask metadata'
+          git push origin HEAD:main
