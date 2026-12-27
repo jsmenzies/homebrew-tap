@@ -18,8 +18,10 @@ brew install --cask jsmenzies/tap/prhq
 A CLI tool for interactively managing the status of multiple Git repositories.
 
 ```bash
-brew install jsmenzies/tap/fresh
+brew install --cask jsmenzies/tap/fresh
 ```
+
+The tap publishes `api/cask/fresh.json` so mise can read Fresh's cask without evaluating Ruby. The publish workflow regenerates it from `Casks/fresh.rb` on each update.
 
 ### autocommit
 
