@@ -2,29 +2,29 @@
 cask "fresh" do
   on_macos do
     postflight_steps do
-      run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "fresh"], chdir: "."
+      run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/fresh"]
     end
   end
 
-  version "2.3.5"
+  version "2.3.6"
 
   on_macos do
     on_arm do
-      sha256 "f2abb0fe15a72e1ab9ec34a99be64f974171b4f3ead9aff2c0a6f4cd21680be9"
+      sha256 "d709d8a65905b2550fdad1578128412ff37fad47626b739fb59258dd0e7f28f6"
       url "https://github.com/jsmenzies/fresh/releases/download/v#{version}/fresh_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5415e2f5bb3305b3c0c67cda85291029d2eda88ab5eddd6d72868f256df3f0c1"
+      sha256 "687ffc0009ced89d2fdd699f3a7d38dc1a269620c53163df262d860bc839b10e"
       url "https://github.com/jsmenzies/fresh/releases/download/v#{version}/fresh_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "3b54cc8175f9982836ea470de0a433178aa10393d41dc2293d814f9f3b0dff5f"
+      sha256 "f5dccdf3409ae78de58d6dbd6562f80879fb67aaa6b73b7094eb441fef4b95fc"
       url "https://github.com/jsmenzies/fresh/releases/download/v#{version}/fresh_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "07d66d973e16f8ba2152e3e74a04f65297eabd22f1049b028e202ed869b01144"
+      sha256 "4b3df3583cdcaee9ce1ba48d9b33d3a433359ec94faedbe025a75d29c554ff40"
       url "https://github.com/jsmenzies/fresh/releases/download/v#{version}/fresh_#{version}_linux_amd64.tar.gz"
     end
   end
