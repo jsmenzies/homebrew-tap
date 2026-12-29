@@ -25,9 +25,9 @@
       ]
     }
   ],
-  "sha256": "d709d8a65905b2550fdad1578128412ff37fad47626b739fb59258dd0e7f28f6",
+  "sha256": "c6dd5fee9e664aa976370bcda81282c169089b56a0d7dc1d32e6ac881d82978a",
   "token": "fresh",
-  "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.6/fresh_2.3.6_darwin_arm64.tar.gz",
+  "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.7/fresh_2.3.7_darwin_arm64.tar.gz",
   "variations": {
     "arm64_linux": {
       "artifacts": [
@@ -37,36 +37,36 @@
           ]
         }
       ],
-      "sha256": "f5dccdf3409ae78de58d6dbd6562f80879fb67aaa6b73b7094eb441fef4b95fc",
-      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.6/fresh_2.3.6_linux_arm64.tar.gz"
+      "sha256": "94e7f49933e9abdc280115929aff793dd3c853c1687e2a1512887914bf474fde",
+      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.7/fresh_2.3.7_linux_arm64.tar.gz"
     },
     "big_sur": {
-      "sha256": "687ffc0009ced89d2fdd699f3a7d38dc1a269620c53163df262d860bc839b10e",
-      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.6/fresh_2.3.6_darwin_amd64.tar.gz"
+      "sha256": "a5e1a70b7b8c98c12637f74a139494bbb71bbe2d55683a083fe6e3b070d98df4",
+      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.7/fresh_2.3.7_darwin_amd64.tar.gz"
     },
     "golden_gate": {
-      "sha256": "687ffc0009ced89d2fdd699f3a7d38dc1a269620c53163df262d860bc839b10e",
-      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.6/fresh_2.3.6_darwin_amd64.tar.gz"
+      "sha256": "a5e1a70b7b8c98c12637f74a139494bbb71bbe2d55683a083fe6e3b070d98df4",
+      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.7/fresh_2.3.7_darwin_amd64.tar.gz"
     },
     "monterey": {
-      "sha256": "687ffc0009ced89d2fdd699f3a7d38dc1a269620c53163df262d860bc839b10e",
-      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.6/fresh_2.3.6_darwin_amd64.tar.gz"
+      "sha256": "a5e1a70b7b8c98c12637f74a139494bbb71bbe2d55683a083fe6e3b070d98df4",
+      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.7/fresh_2.3.7_darwin_amd64.tar.gz"
     },
     "sequoia": {
-      "sha256": "687ffc0009ced89d2fdd699f3a7d38dc1a269620c53163df262d860bc839b10e",
-      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.6/fresh_2.3.6_darwin_amd64.tar.gz"
+      "sha256": "a5e1a70b7b8c98c12637f74a139494bbb71bbe2d55683a083fe6e3b070d98df4",
+      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.7/fresh_2.3.7_darwin_amd64.tar.gz"
     },
     "sonoma": {
-      "sha256": "687ffc0009ced89d2fdd699f3a7d38dc1a269620c53163df262d860bc839b10e",
-      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.6/fresh_2.3.6_darwin_amd64.tar.gz"
+      "sha256": "a5e1a70b7b8c98c12637f74a139494bbb71bbe2d55683a083fe6e3b070d98df4",
+      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.7/fresh_2.3.7_darwin_amd64.tar.gz"
     },
     "tahoe": {
-      "sha256": "687ffc0009ced89d2fdd699f3a7d38dc1a269620c53163df262d860bc839b10e",
-      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.6/fresh_2.3.6_darwin_amd64.tar.gz"
+      "sha256": "a5e1a70b7b8c98c12637f74a139494bbb71bbe2d55683a083fe6e3b070d98df4",
+      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.7/fresh_2.3.7_darwin_amd64.tar.gz"
     },
     "ventura": {
-      "sha256": "687ffc0009ced89d2fdd699f3a7d38dc1a269620c53163df262d860bc839b10e",
-      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.6/fresh_2.3.6_darwin_amd64.tar.gz"
+      "sha256": "a5e1a70b7b8c98c12637f74a139494bbb71bbe2d55683a083fe6e3b070d98df4",
+      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.7/fresh_2.3.7_darwin_amd64.tar.gz"
     },
     "x86_64_linux": {
       "artifacts": [
@@ -76,9 +76,9 @@
           ]
         }
       ],
-      "sha256": "4b3df3583cdcaee9ce1ba48d9b33d3a433359ec94faedbe025a75d29c554ff40",
-      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.6/fresh_2.3.6_linux_amd64.tar.gz"
+      "sha256": "6c12b189d002978c74dd8d98df9708eaaa685674d60a15a8446ea1aa266a308c",
+      "url": "https://github.com/jsmenzies/fresh/releases/download/v2.3.7/fresh_2.3.7_linux_amd64.tar.gz"
     }
   },
-  "version": "2.3.6"
+  "version": "2.3.7"
 }
